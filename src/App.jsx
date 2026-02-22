@@ -1,9 +1,9 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
 
-import TaskInput from './TaskInput'
+import TaskInput from './components/TaskInput'
 
 function App() {
-    const [tasks, setTasks] = useState(0)
+    const [tasks, setTasks] = useState([]);
 
     const addTask = (text) => {
         if (!text.trim()) return;
